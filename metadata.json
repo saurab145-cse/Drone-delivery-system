@@ -1,0 +1,8 @@
+
+{
+  "name": "SkyDash Drone Delivery",
+  "description": "A cutting-edge drone delivery management system with real-time route optimization, shortest-path calculation (Dijkstra's), and interactive delivery simulation.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
